@@ -33,3 +33,19 @@ git add .
 git commit -m "Your awesome message"
 git push origin master
 ```
+
+
+Resources used:
+
+https://fonts.google.com/specimen/Pacifico?sidebar.open=true&selection.family=Pacifico
+
+https://flatuicolors.com/palette/gb
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/scale3d
+
+https://api.chucknorris.io/jokes/random
+
+https://chuck-norris-jokes.ivanms1.now.sh/
+
+https://www.youtube.com/watch?v=ZvBfdocJOlY
+
